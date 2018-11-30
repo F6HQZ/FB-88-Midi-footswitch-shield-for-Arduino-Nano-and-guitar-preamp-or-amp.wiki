@@ -8,7 +8,7 @@ It looks simple and easy to replace the FS-77 footswitch with an Arduino/Nano, b
 
 After having done some first tests with the Arduino/Nano, I have decided to create an interface, a board usualy named "a shield" ready to receive an Arduino Nano ith the correct socket, but to do more than required to create a board more "universal" than this project only, for few musician of my friends... The FB-88 was born !
 
-So, this FS-88 is a perfect interface (yes, yes !) to connect any Arduino/Nano to some special audio equipment in any positive voltage from ground to +40V, negative from ground to -40V, or symetrical surrounding the ground reference for about +- 22V. Yes, it works !
+So, this FS-88 is a perfect interface (yes, yes !) to connect any Arduino/Nano to some special audio equipment in any positive voltage from ground to +40V, negative from ground to -40V, or symetrical surrounding the ground reference for about +- 22V. And my FB-88 interface protects the Arduino/Nano from the human body electrostatic discharges until 8kV ! Yes, it works !
 
 Rather to let a strict minimum possibilities as the old, rare, and too high priced FS-77 when found as second hand on eBay or other musician WEB site or forum, I have added a kind of automatic/instinctive memorisation capability, storing the REV/FX/EQ status for each preamp 4 channels, restoring these status at each channel recalling. Only one push to do on the channel section switch, fast and easy !
 
