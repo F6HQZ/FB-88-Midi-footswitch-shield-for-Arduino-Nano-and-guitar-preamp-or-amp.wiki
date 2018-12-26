@@ -28,5 +28,8 @@ If you want one FB-88 complete card, all components populated, fully checked by 
 
 https://www.quintium.fr/19-musiciens
 
+Mine, in an home-made enclosure :
+![](https://medias.audiofanzine.com/images/thumbs3/carvin-quad-x-amp-2464780.jpg)
+
 Best Regards,
 Francois BERGERET
