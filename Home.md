@@ -8,7 +8,7 @@ It looks simple and easy to replace the FS-77 footswitch with an Arduino/Nano, b
 
 After having done some first tests with the Arduino/Nano, I have decided to create an interface, a board usualy named "a shield" ready to receive an Arduino Nano ith the correct socket, but to do more than required to create a board more "universal" than this project only, for few musician of my friends... The FB-88 was born !
 
-So, this FS-88 is a perfect interface (yes, yes !) to connect any Arduino/Nano to some special audio equipment in any positive voltage from ground to +40V, negative from ground to -40V, or symetrical surrounding the ground reference for about +- 22V. And my FB-88 interface protects the Arduino/Nano from the human body electrostatic discharges until 8kV ! Yes, it works !
+So, this FB-88 is a perfect interface (yes, yes !) to connect any Arduino/Nano to some special audio equipment in any positive voltage from ground to +40V, negative from ground to -40V, or symetrical surrounding the ground reference for about +- 22V. And my FB-88 interface protects the Arduino/Nano from the human body electrostatic discharges until 8kV ! Yes, it works !
 
 Rather to let a strict minimum possibilities as the old, rare, and too high priced FS-77 when found as second hand on eBay or other musician WEB site or forum, I have added a kind of automatic/instinctive memorisation capability, storing the REV/FX/EQ status for each preamp 4 channels, restoring these status at each channel recalling. Only one push to do on the channel section switch, fast and easy !
 
@@ -17,7 +17,7 @@ And, I have finaly added a Midi standard interface because the Quad-X already ha
 And, the piece of cake : anybody can upgrade any old guitar preamp or amp by adding Midi control to some having not !!!
 Using this FB-88 do the job, my friends ! 
 
-My FS-88 not only listen Midi instructions , but also send them at each button pushed. Not only one, but as you want !
+My FB-88 not only listen Midi instructions , but also send them at each button pushed. Not only one, but as you want !
 Imagine when you push Chan1 button on my footswitch, not only you are changing the channel on your "so good amp having the best tone" but you are sending Midi instructions to other Midi compatible equipments, multi-effect machine, pedals, perharps switching color lights "in your face" on stage, any Midi machine, realy.
 
 I own an old but running too FCB-1010 Behringer wich is ok for lot of use, but I override the possbilities because of the number of Midi instructions and logic limitations of the FC-1010. My FB-88 can do more and any user can modify the Source Code to stick to his own use. This is the paradise when Open Source, no ? You can correct my code, improve it, replace it, as you want.
