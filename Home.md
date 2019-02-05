@@ -14,13 +14,13 @@ Rather to let a strict minimum possibilities as the old, rare, and too high pric
 
 And, I have finaly added a Midi standard interface because the Quad-X already have one, but not authorising to select/unselect the effects status remotely, only the channels ! Yes, this seems odd but it's true ! As the footswitch as a full access to them, adding Midi to it let me to send Midi instructions to use REV/FX/EQ remotely from a Midi software as example.
 
-And, the piece of cake : anybody can upgrade any old guitar preamp or amp by adding Midi control to some having not !!!
+And now, the piece of cake : anybody can upgrade any old guitar preamp or amp by adding Midi control to some having not !!!
 Using this FB-88 do the job, my friends ! 
 
 My FB-88 not only listen Midi instructions , but also send them at each button pushed. Not only one, but as you want !
-Imagine when you push Chan1 button on my footswitch, not only you are changing the channel on your "so good amp having the best tone" but you are sending Midi instructions to other Midi compatible equipments, multi-effect machine, pedals, perharps switching color lights "in your face" on stage, any Midi machine, realy.
+Imagine when you push Chan1 button on my footswitch, not only you are changing the channel on your "so good amp having the best tone" but you are sending Midi instructions to other Midi compatible equipments, multi-effect machine, pedals, PC software, perharps switching color lights "in your face" on stage, any Midi machine, realy.
 
-I own an old but running too FCB-1010 Behringer wich is ok for lot of use, but I override the possbilities because of the number of Midi instructions and logic limitations of the FC-1010. My FB-88 can do more and any user can modify the Source Code to stick to his own use. This is the paradise when Open Source, no ? You can correct my code, improve it, replace it, as you want.
+I own an old but running too FCB-1010 Behringer wich is ok for lot of use, but I override the possibilities because of the number of Midi instructions and logic limitations of the FC-1010. My FB-88 can do more and any user can modify the Source Code to stick to his own use. This is the paradise when Open Source, no ? You can correct my code, improve it, replace it, as you want.
 
 Have fun with it and let me know what you are doing with !
 
