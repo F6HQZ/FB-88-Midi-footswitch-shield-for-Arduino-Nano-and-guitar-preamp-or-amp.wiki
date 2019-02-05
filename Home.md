@@ -1,6 +1,6 @@
 Welcome to my FB-88 Midi switchboard shield for Arduino/Nano !
 ![FB-88 Arduino/Nano shield to create your own Midi footswitch or Midi upgrade for your guitar preamp/amp](https://medias.audiofanzine.com/images/thumbs3/carvin-quad-x-amp-2464779.jpg)
-This was a project to create a footswitch for my old Carvin Quad-X electric guitar preamplifier form the 90s'.
+This was a project to create a footswitch for my old Carvin Quad-X electric guitar preamplifier from the 90s'.
 
 Carvin has manufactured a proprietary footswitch for it, the FS-77, with a negative voltage logic on the DB9 connector reserved to it on the Quad-X preamp.
 
