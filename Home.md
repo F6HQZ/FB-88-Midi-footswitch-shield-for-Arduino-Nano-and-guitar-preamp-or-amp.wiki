@@ -14,6 +14,8 @@ Rather to let a strict minimum possibilities as the old, rare, and too high pric
 
 And, I have finaly added a Midi standard interface because the Quad-X already have one, but not authorising to select/unselect the effects status remotely, only the channels ! Yes, this seems odd but it's true ! As the footswitch as a full access to them, adding Midi to it let me to send Midi instructions to use REV/FX/EQ remotely from a Midi software as example.
 
+![FB-88 Arduino/Nano shield to create your own Midi footswitch or Midi upgrade for your guitar preamp/amp](https://scontent-cdt1-1.xx.fbcdn.net/v/t1.0-9/46638508_10156358244858451_2031950238918377472_n.jpg?_nc_cat=100&_nc_ht=scontent-cdt1-1.xx&oh=349f689ce820660463efe57dcd7a7815&oe=5CEB160C)
+
 And now, the piece of cake : anybody can upgrade any old guitar preamp or amp by adding Midi control to some having not !!!
 Using this FB-88 do the job, my friends ! 
 
